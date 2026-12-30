@@ -12,4 +12,6 @@
 - 😄 Pronouns: He/Him
 
 ### Skills ###
-![Skills](https://skillicons.dev/icons?i=autocad,html,cs,c,py)
+| ![AutoCAD](https://skillicons.dev/icons?i=autocad) | ![HTML](https://skillicons.dev/icons?i=html) | ![C#](https://skillicons.dev/icons?i=cs) | ![C](https://skillicons.dev/icons?i=c) | ![Python](https://skillicons.dev/icons?i=py) |
+|:---:|:---:|:---:|:---:|:---:|
+| AutoCAD | HTML | C# | C | Python |
