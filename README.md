@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi👋I am Lee Ming Han
+
+### Intro Myself ###
+- 🔭 I’m currently finding work about Information system and electrical technician engineering
+- 🌱 I’m currently learning Artificial Intelligence and learning create a webpage and back end develop.
+- 🤔 I’m looking for help with ...
+- 📫 How to reach me:
+💼 LinkedIn: [Lee Ming Han](https://www.linkedin.com/in/ming-han-lee-01360439b/)
+🐙 GitHub: [Lion0914]()
+- 😄 Pronouns: He/Him
+
 
 <!--
 **Lion0914/Lion0914** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
