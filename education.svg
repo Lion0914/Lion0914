@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="190" viewBox="0 0 560 190">
+  <style>
+    text { font: 14px Consolas, monospace; fill: #e6edf3; }
+    g { animation: show 10s infinite backwards; }
+    @keyframes show {
+      0% { opacity: 0; }
+      8%, 90% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { g { animation: none; } }
+  </style>
+  <rect width="560" height="190" rx="8" fill="#0d1117"/>
+  <path d="M28 34V154" stroke="#3fb950" stroke-width="2"/>
+
+  <g style="animation-delay:2.4s">
+    <circle cx="28" cy="34" r="6" fill="#3fb950"/>
+    <text x="48" y="39">2024  DKM Level 4, Electronic Product Development</text>
+  </g>
+  <g style="animation-delay:1.6s">
+    <circle cx="28" cy="74" r="6" fill="#3fb950"/>
+    <text x="48" y="79">2020  SKM Level 3, Electronic Industry</text>
+  </g>
+  <g style="animation-delay:.8s">
+    <circle cx="28" cy="114" r="6" fill="#3fb950"/>
+    <text x="48" y="119">2019  SKM Level 2, Electronic Industry</text>
+  </g>
+  <g>
+    <circle cx="28" cy="154" r="6" fill="#3fb950"/>
+    <text x="48" y="159">2017  UEC Junior, Chung Hwa High School</text>
+  </g>
+</svg>
