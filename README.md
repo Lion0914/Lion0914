@@ -3,7 +3,7 @@
 ### Intro Myself ###
 - 🔭 I’m currently finding work about Information system and electrical technician engineering
 - 🌱 I’m currently learning Artificial Intelligence and learning create a webpage and back end develop.
-- 🤔 I’m looking for help with ...
+- 🤔 I’m looking for help with debugging and create UIUX design in webpage
 - 📫 How to reach me:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Lee_Ming_Han-0A66C2?style=flat-square)](https://www.linkedin.com/in/ming-han-lee-01360439b/)
