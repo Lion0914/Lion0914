@@ -5,9 +5,9 @@
 - 🌱 I’m currently learning Artificial Intelligence and learning create a webpage and back end develop.
 - 🤔 I’m looking for help with ...
 - 📫 How to reach me:
+LinkedIn: [Lee Ming Han](https://www.linkedin.com/in/ming-han-lee-01360439b/)
 
-💼 LinkedIn: [Lee Ming Han](https://www.linkedin.com/in/ming-han-lee-01360439b/)
-🐙 GitHub: [Lion0914]()
+| GitHub: [Lion0914](https://github.com/Lion0914)
 
 - 😄 Pronouns: He/Him
 
