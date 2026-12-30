@@ -12,8 +12,4 @@
 - 😄 Pronouns: He/Him
 
 ### Skills ###
-![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square&logo=autocad&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Skills](https://skillicons.dev/icons?i=autocad,html,cs,c,py)
