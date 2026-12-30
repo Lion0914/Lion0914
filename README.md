@@ -17,19 +17,4 @@
 | AutoCAD | HTML | C# | C | Python |
 
 ### Education
-
-```text
-* 2024  (HEAD) DKM Level 4 · Electronic Product Development
-|              VTAR Institute, CGPA 3.30
-|
-* 2020         SKM Level 3 · Electronic Industry
-|              VTAR Institute
-|
-* 2019         SKM Level 2 · Electronic Industry
-|              VTAR Institute
-|
-* 2017         UEC Junior
-               Chung Hwa High School   <- initial commit
-```
-
----
+![DKM Level 4 (2024, CGPA 3.30), SKM Level 3 (2020) and Level 2 (2019) at VTAR Institute; UEC Junior, Chung Hwa High School (2017)](./education.svg)
