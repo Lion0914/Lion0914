@@ -15,3 +15,20 @@
 | ![AutoCAD](https://skillicons.dev/icons?i=autocad) | ![HTML](https://skillicons.dev/icons?i=html) | ![C#](https://skillicons.dev/icons?i=cs) | ![C](https://skillicons.dev/icons?i=c) | ![Python](https://skillicons.dev/icons?i=py) |
 |:---:|:---:|:---:|:---:|:---:|
 | AutoCAD | HTML | C# | C | Python |
+
+### Education
+
+```text
+2022.09 - 2024.02   VTAR Institute
+                    DKM Level 4, Electronic Product Development (EE-021-4)
+                    CGPA 3.30
+
+2020.01 - 2020.12   VTAR Institute
+                    SKM Level 3, Electronic Industry (EE-021-3)
+
+2019.01 - 2019.12   VTAR Institute
+                    SKM Level 2, Electronic Industry (EE-021-2)
+
+2014.01 - 2017.11   Chung Hwa High School
+                    UEC Junior (Unified Examination Certificate)
+```
